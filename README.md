@@ -74,4 +74,5 @@
 - **2026-12-28**：发布首版 2026 国内 AI 视频平台与 Seedance 2.5 成本对比表、每日免费额度说明及实测防翻车提示词模板。
 
 - [2027 实测：Seedance 2.6 砍掉 480P 后的算力账本（480P+超分 vs 云端 ¥1 直出 1080P）](docs/seedance-2-6-vs-480p-upscale-2027.md)
-- [2027 实测：AI 漫剧与电商视频 3D 白模控姿工作流成本账本：Blender 本地动捕 vs 云端 15 套白模直出 ¥1/条](docs/ai-pose-control-white-model-workflow-2027.md)（2027-01-02 更新）
+- [2027 实测：AI 漫剧与电商视频 3D 白模控姿工作流成本账本：Blender 本地动捕 vs 云端 15 套白模直出 ¥1/条](docs/ai-pose-control-white-model-workflow-2027.md)
+- [2027 实测：电商主图视频与带货素材 AI 批量生成成本账本：外包 / 按秒积分 vs 云镜 AI ¥1/条一口价](docs/ecommerce-product-video-ai-cost-2027.md)（2027-01-02 更新）
